@@ -1,0 +1,84 @@
+{
+  "name": "ai-first-repo-pack",
+  "version": "0.1.0",
+  "type": "repo-scaffold-pack",
+  "summary": "AI-first repository scaffold for Codex CLI and Claude Code.",
+  "recommended_order": [
+    "ai-first-bottleneck",
+    "digital-expert-test",
+    "execution-architecture-triage",
+    "verification-first-delivery"
+  ],
+  "skills": [
+    {
+      "id": "ai-first-bottleneck",
+      "path": "skills/ai-first-bottleneck/SKILL.md",
+      "purpose": "Reframe work from human effort to AI-doable work plus true bottlenecks.",
+      "handoffs": [
+        "digital-expert-test",
+        "execution-architecture-triage",
+        "verification-first-delivery"
+      ]
+    },
+    {
+      "id": "digital-expert-test",
+      "path": "skills/digital-expert-test/SKILL.md",
+      "purpose": "Decide whether a competent remote digital expert could attempt a task through available surfaces.",
+      "handoffs": [
+        "ai-first-bottleneck",
+        "execution-architecture-triage",
+        "verification-first-delivery"
+      ]
+    },
+    {
+      "id": "execution-architecture-triage",
+      "path": "skills/execution-architecture-triage/SKILL.md",
+      "purpose": "Choose deterministic, agentic, or hybrid architecture for a task or workflow.",
+      "handoffs": [
+        "verification-first-delivery",
+        "ai-first-bottleneck",
+        "digital-expert-test"
+      ]
+    },
+    {
+      "id": "verification-first-delivery",
+      "path": "skills/verification-first-delivery/SKILL.md",
+      "purpose": "Define deterministic evidence, probes, validators, and rollback before side effects.",
+      "handoffs": [
+        "execution-architecture-triage",
+        "ai-first-bottleneck",
+        "digital-expert-test"
+      ]
+    }
+  ],
+  "templates": [
+    "templates/AGENTS.md",
+    "templates/CLAUDE.md"
+  ],
+  "agents": [
+    {
+      "id": "strategy-architect",
+      "path": "agents/claude/strategy-architect.md",
+      "target": "claude"
+    },
+    {
+      "id": "strategy_architect",
+      "path": "agents/codex/strategy_architect.toml",
+      "target": "codex"
+    }
+  ],
+  "docs": [
+    "docs/ai-first/capability-profile.md",
+    "docs/ai-first/deterministic-vs-agentic.md",
+    "docs/ai-first/operating-model.md"
+  ],
+  "scripts": [
+    "scripts/build-pack.sh",
+    "scripts/build-pack.ps1",
+    "scripts/inject-ai-first-context.sh",
+    "scripts/inject-ai-first-context.ps1",
+    "scripts/smoke-test.sh",
+    "scripts/smoke-test.ps1"
+  ]
+}
+

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Digital Expert Test"
+  short_description: "Decide whether a remote digital expert model should attempt the task."
+policy:
+  allow_implicit_invocation: true
