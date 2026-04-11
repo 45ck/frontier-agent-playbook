@@ -1,6 +1,6 @@
 # frontier-agent-playbook
 
-Canonical doctrine and skills for frontier agents.
+Shared doctrine, copy-ready instruction files, and installable skills for repos that want frontier-agent operating assumptions.
 
 This repo is intentionally simple.
 
@@ -30,6 +30,16 @@ The intended use is simple:
 3. copy the relevant skills if the project uses them
 
 No build step is required.
+
+## With skill-harness
+
+If you already use [`45ck/skill-harness`](https://github.com/45ck/skill-harness), install the playbook skills with:
+
+```bash
+./skill-harness install --packs=frontier-agent-playbook --packs-only
+```
+
+Use `skill-harness` for global skill installation. Use this repo directly when you want to copy doctrine files into a project.
 
 ## What It Is Not
 
@@ -130,6 +140,12 @@ Run pre-ai-scarcity-thinking on this business or career advice before accepting 
 Use llm-default-architecture for this feature plan.
 Apply digital-expert-test before rejecting this automation idea.
 ```
+
+## Related repos
+
+- [`45ck/skill-harness`](https://github.com/45ck/skill-harness) - installs these skills and wires them into shared agent loadouts
+- [`45ck/repo-branding-skill`](https://github.com/45ck/repo-branding-skill) - companion utility for README visuals, logos, and social-preview assets
+- [`45ck/software-architecture-skills`](https://github.com/45ck/software-architecture-skills) - architecture-focused pack that pairs naturally with the doctrine here
 
 ## License
 
