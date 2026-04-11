@@ -11,3 +11,12 @@ Typical triggers:
 - "we can just script the browser selectors"
 - "maybe the LLM should only call a deterministic pipeline"
 
+Common families:
+
+- retrieval fallback
+- routing fallback
+- UI fallback
+- extraction fallback
+- hiring and workflow fallback
+
+For a larger issue-sourced example library, see `docs/frontier-model-context/legacy-automation-fallback-field-reports.md`.

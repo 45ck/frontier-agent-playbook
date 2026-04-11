@@ -13,6 +13,18 @@ The model is asked for an LLM-native system, but it falls back to old automation
 
 The shared pattern is simple: the LLM is treated like a thin wrapper around deterministic automation instead of the main reasoning engine.
 
+## Common families
+
+The same failure mode shows up in several recurring families:
+
+- retrieval fallback: fuzzy semantic retrieval collapses back into exact-match bias, brittle hybrid heuristics, or unstable reranking
+- routing fallback: tool use and orchestration collapse back into hand-written switches, keyword routers, or rigid chains
+- UI fallback: browser work collapses back into brittle selectors or shallow interaction logic that cannot track real page state
+- extraction fallback: messy documents collapse back into templates, regexes, provider-specific branches, or schema crutches
+- hiring and workflow fallback: exact-match filters, threshold cuts, and static questionnaires replace broader semantic judgment
+
+For a larger issue-sourced example corpus, see [legacy-automation-fallback-field-reports.md](./legacy-automation-fallback-field-reports.md).
+
 ## Common examples
 
 1. A support triage design turns into subject/body keyword rules instead of intent classification plus tool routing.
@@ -60,4 +72,3 @@ When this failure mode appears:
 - [Amazon Bedrock Data Automation](https://docs.aws.amazon.com/bedrock/latest/userguide/bda.html)
 - [AI agent-driven browser automation for enterprise workflow management](https://aws.amazon.com/blogs/machine-learning/ai-agent-driven-browser-automation-for-enterprise-workflow-management/)
 - [The rise of autonomous agents](https://aws.amazon.com/blogs/aws-insights/the-rise-of-autonomous-agents-what-enterprise-leaders-need-to-know-about-the-next-wave-of-ai/)
-

@@ -30,6 +30,7 @@ This pack packages that context into reusable templates, repo-local skills, supp
 - Includes repo-local docs under `docs/frontier-model-context/`
 - Includes benchmark and capability-prior docs to calibrate model expectations
 - Includes a concrete legacy-automation-fallback checklist and examples
+- Includes an issue-sourced legacy-automation-fallback field-report library across retrieval, routing, UI, extraction, and hiring systems
 - Includes a paired business/career/process failure mode: pre-AI scarcity thinking
 - Includes a 50-example library for spotting outdated labor-scarcity assumptions
 - Includes sync and smoke-test scripts so the pack stays maintainable
