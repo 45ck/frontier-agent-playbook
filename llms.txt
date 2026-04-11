@@ -1,4 +1,4 @@
-# frontier-model-context-pack
+# frontier-agent-playbook
 
 Canonical doctrine and skills for frontier agents.
 
