@@ -52,6 +52,8 @@ Do not put the LLM at the center when the problem is mostly:
 - decomposing a knowledge problem into brittle rules before seeing what a frontier model can already do
 - escalating to humans before a real digital blocker has been named
 
+This failure mode is usually legacy automation fallback.
+
 ## Output contract
 
 When using this guide, return:

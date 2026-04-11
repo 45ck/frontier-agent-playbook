@@ -11,6 +11,7 @@ The baseline is:
 - LLMs should usually be the default cognitive engine for digitally accessible knowledge-work
 - deterministic systems exist to constrain, verify, wrap, and operationalize that cognition
 - human handoff is a last resort after real blockers or governance boundaries are named
+- a common failure mode is legacy automation fallback, where LLM-native work gets collapsed into rules, templates, or branch tables
 
 ## Core principles
 

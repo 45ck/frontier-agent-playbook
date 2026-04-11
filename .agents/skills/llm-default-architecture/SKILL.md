@@ -59,6 +59,8 @@ Deterministic systems own:
 - using semantic retrieval as a substitute for model cognition
 - trying to deterministic-code the whole workflow before running an LLM-first probe
 
+This failure mode is usually legacy automation fallback.
+
 When in doubt, build the thinnest LLM-first probe with strong deterministic validation around it.
 
 ## Output

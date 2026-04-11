@@ -198,6 +198,7 @@ Next steps:
   2. Fill any TODO commands left in AGENTS.md
   3. Try:
      - Use frontier-model-context before deciding what the model should attempt.
+     - Run legacy-automation-fallback on this design before accepting a rules-first workflow.
      - Use llm-default-architecture for this task.
      - Apply digital-expert-test before rejecting this idea.
      - Use strategy_architect to map the repo and choose the control plane.

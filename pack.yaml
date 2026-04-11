@@ -5,6 +5,7 @@
   "summary": "Frontier model context scaffold for Codex CLI and Claude Code.",
   "recommended_order": [
     "frontier-model-context",
+    "legacy-automation-fallback",
     "digital-expert-test",
     "llm-default-architecture",
     "verification-first-delivery"
@@ -15,7 +16,18 @@
       "path": "skills/frontier-model-context/SKILL.md",
       "purpose": "Load benchmark-informed priors about frontier model capability before designing the solution.",
       "handoffs": [
+        "legacy-automation-fallback",
         "digital-expert-test",
+        "llm-default-architecture",
+        "verification-first-delivery"
+      ]
+    },
+    {
+      "id": "legacy-automation-fallback",
+      "path": "skills/legacy-automation-fallback/SKILL.md",
+      "purpose": "Detect when LLM-native work is being collapsed into legacy deterministic automation patterns.",
+      "handoffs": [
+        "frontier-model-context",
         "llm-default-architecture",
         "verification-first-delivery"
       ]
@@ -70,6 +82,7 @@
   "docs": [
     "docs/frontier-model-context/capability-profile.md",
     "docs/frontier-model-context/benchmark-signals.md",
+    "docs/frontier-model-context/legacy-automation-fallback.md",
     "docs/frontier-model-context/llm-first-system-design.md",
     "docs/frontier-model-context/operating-model.md"
   ],

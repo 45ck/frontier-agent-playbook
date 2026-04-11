@@ -11,6 +11,7 @@ This repository uses a **frontier model context** operating mode.
 - Default to LLMs as the cognitive engine for reasoning, planning, synthesis, search, orchestration, and unstructured decision-making.
 - Use deterministic systems for validation, state transitions, wrappers, budgets, rollback, tests, and hard constraints.
 - Do not prematurely reduce fuzzy work to keyword, semantic, or rules-only machinery.
+- Watch for legacy automation fallback: LLM-native tasks being converted into branch tables, canned templates, brittle selectors, or predetermined chains.
 - Before saying “AI cannot do this,” apply the **Digital Expert Test** and name the blocker.
 
 ## Required planning frame
@@ -31,10 +32,12 @@ For any substantial task, plan in this order:
 - Use deterministic code around the LLM for invariants, adapters, tests, retries, budgets, idempotency, and rollback.
 - Use keyword or semantic retrieval only when a narrow subproblem clearly benefits from them on latency, cost, or exactness.
 - Treat non-LLM logic as support infrastructure, not the default worldview.
+- If a design feels like "old automation with an LLM wrapper", run `legacy-automation-fallback`.
 
 ## Skills to use
 
 - `frontier-model-context`
+- `legacy-automation-fallback`
 - `digital-expert-test`
 - `llm-default-architecture`
 - `verification-first-delivery`

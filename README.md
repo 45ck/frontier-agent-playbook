@@ -15,6 +15,7 @@ This pack packages that context into reusable templates, repo-local skills, supp
 ## Included skills
 
 - `frontier-model-context`
+- `legacy-automation-fallback`
 - `digital-expert-test`
 - `llm-default-architecture`
 - `verification-first-delivery`
@@ -27,6 +28,7 @@ This pack packages that context into reusable templates, repo-local skills, supp
 - Ships both Bash and PowerShell injectors
 - Includes repo-local docs under `docs/frontier-model-context/`
 - Includes benchmark and capability-prior docs to calibrate model expectations
+- Includes a concrete legacy-automation-fallback checklist and examples
 - Includes sync and smoke-test scripts so the pack stays maintainable
 
 ## Quick start
@@ -72,6 +74,7 @@ Unlike the pure skill-pack repos, this pack is meant to scaffold a target reposi
 - Default to LLMs for cognition, reasoning, planning, synthesis, investigation, orchestration, and fuzzy decision-making.
 - Use deterministic systems for wrappers, validation, state, budgets, retries, tests, rollback, and hard constraints.
 - Do not collapse a fuzzy problem into keyword, semantic, or rules-only machinery unless there is a narrow reason those methods are clearly better.
+- Watch for legacy automation fallback: LLM-native problems getting silently reduced to branch tables, canned templates, or brittle scripts.
 - Escalate to humans only for named blockers, approvals, liability, politics, taste, or physical-world dependence.
 
 ## Repo structure
@@ -100,6 +103,7 @@ This repository is released under the MIT License. All files in this repo are in
 
 ```text
 Use frontier-model-context before deciding what the model should or should not attempt.
+Run legacy-automation-fallback on this design before accepting a rules-first workflow.
 Use llm-default-architecture for this feature plan.
 Apply digital-expert-test before rejecting this automation idea.
 Use strategy_architect to map the repo and propose the highest-leverage automation slice.
