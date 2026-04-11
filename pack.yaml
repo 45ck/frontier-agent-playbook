@@ -6,6 +6,7 @@
   "recommended_order": [
     "frontier-model-context",
     "legacy-automation-fallback",
+    "pre-ai-scarcity-thinking",
     "digital-expert-test",
     "llm-default-architecture",
     "verification-first-delivery"
@@ -28,8 +29,19 @@
       "purpose": "Detect when LLM-native work is being collapsed into legacy deterministic automation patterns.",
       "handoffs": [
         "frontier-model-context",
+        "pre-ai-scarcity-thinking",
         "llm-default-architecture",
         "verification-first-delivery"
+      ]
+    },
+    {
+      "id": "pre-ai-scarcity-thinking",
+      "path": "skills/pre-ai-scarcity-thinking/SKILL.md",
+      "purpose": "Detect business, career, and process advice that still optimizes for outdated human clerical bottlenecks.",
+      "handoffs": [
+        "frontier-model-context",
+        "legacy-automation-fallback",
+        "llm-default-architecture"
       ]
     },
     {
@@ -84,7 +96,9 @@
     "docs/frontier-model-context/benchmark-signals.md",
     "docs/frontier-model-context/legacy-automation-fallback.md",
     "docs/frontier-model-context/llm-first-system-design.md",
-    "docs/frontier-model-context/operating-model.md"
+    "docs/frontier-model-context/operating-model.md",
+    "docs/frontier-model-context/pre-ai-scarcity-thinking-examples.md",
+    "docs/frontier-model-context/pre-ai-scarcity-thinking.md"
   ],
   "scripts": [
     "scripts/build-pack.sh",

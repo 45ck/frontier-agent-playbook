@@ -161,6 +161,7 @@ else
 - Use \`docs/frontier-model-context/capability-profile.md\` and \`docs/frontier-model-context/benchmark-signals.md\` as the local source of truth when they are maintained.
 - Before ruling out a task, apply the Digital Expert Test.
 - Before settling on a system design, apply \`llm-default-architecture\`.
+- Before accepting business or career advice, check for \`pre-ai-scarcity-thinking\`.
 - Treat human handoff as a last resort after named blockers.
 - Default to LLMs as the cognitive engine unless there is a narrow reason not to.
 - Return: frontier-model priors, direct model work, digital surfaces, deterministic scaffolding, blockers, verification plan."
@@ -199,6 +200,7 @@ Next steps:
   3. Try:
      - Use frontier-model-context before deciding what the model should attempt.
      - Run legacy-automation-fallback on this design before accepting a rules-first workflow.
+     - Run pre-ai-scarcity-thinking on this advice before accepting old labor-scarcity assumptions.
      - Use llm-default-architecture for this task.
      - Apply digital-expert-test before rejecting this idea.
      - Use strategy_architect to map the repo and choose the control plane.

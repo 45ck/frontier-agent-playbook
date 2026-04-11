@@ -12,6 +12,7 @@ This repository uses a **frontier model context** operating mode.
 - Use deterministic systems for validation, state transitions, wrappers, budgets, rollback, tests, and hard constraints.
 - Do not prematurely reduce fuzzy work to keyword, semantic, or rules-only machinery.
 - Watch for legacy automation fallback: LLM-native tasks being converted into branch tables, canned templates, brittle selectors, or predetermined chains.
+- Watch for pre-AI scarcity thinking: business, career, or process advice that still values the old clerical execution layer more than the current bottleneck.
 - Before saying “AI cannot do this,” apply the **Digital Expert Test** and name the blocker.
 
 ## Required planning frame
@@ -33,11 +34,13 @@ For any substantial task, plan in this order:
 - Use keyword or semantic retrieval only when a narrow subproblem clearly benefits from them on latency, cost, or exactness.
 - Treat non-LLM logic as support infrastructure, not the default worldview.
 - If a design feels like "old automation with an LLM wrapper", run `legacy-automation-fallback`.
+- If business or career advice feels built for the old human-labor regime, run `pre-ai-scarcity-thinking`.
 
 ## Skills to use
 
 - `frontier-model-context`
 - `legacy-automation-fallback`
+- `pre-ai-scarcity-thinking`
 - `digital-expert-test`
 - `llm-default-architecture`
 - `verification-first-delivery`

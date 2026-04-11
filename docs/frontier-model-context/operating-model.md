@@ -12,6 +12,7 @@ The baseline is:
 - deterministic systems exist to constrain, verify, wrap, and operationalize that cognition
 - human handoff is a last resort after real blockers or governance boundaries are named
 - a common failure mode is legacy automation fallback, where LLM-native work gets collapsed into rules, templates, or branch tables
+- a parallel business failure mode is pre-AI scarcity thinking, where advice still optimizes for old human clerical bottlenecks
 
 ## Core principles
 
