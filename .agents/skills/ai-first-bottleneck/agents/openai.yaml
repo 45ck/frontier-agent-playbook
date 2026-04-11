@@ -1,5 +1,0 @@
-interface:
-  display_name: "AI-First Bottleneck"
-  short_description: "Reframe work around AI-doable labor and real bottlenecks."
-policy:
-  allow_implicit_invocation: true

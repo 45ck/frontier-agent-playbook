@@ -1,19 +1,19 @@
 {
-  "name": "ai-first-repo-pack",
+  "name": "agentic-engineering-repo-pack",
   "version": "0.1.0",
   "type": "repo-scaffold-pack",
-  "summary": "AI-first repository scaffold for Codex CLI and Claude Code.",
+  "summary": "Agentic engineering repository scaffold for Codex CLI and Claude Code.",
   "recommended_order": [
-    "ai-first-bottleneck",
+    "agentic-engineering-frame",
     "digital-expert-test",
     "execution-architecture-triage",
     "verification-first-delivery"
   ],
   "skills": [
     {
-      "id": "ai-first-bottleneck",
-      "path": "skills/ai-first-bottleneck/SKILL.md",
-      "purpose": "Reframe work from human effort to AI-doable work plus true bottlenecks.",
+      "id": "agentic-engineering-frame",
+      "path": "skills/agentic-engineering-frame/SKILL.md",
+      "purpose": "Evaluate work as if marginal intelligence labor is cheap, so bottlenecks shift to surfaces, control, and verification.",
       "handoffs": [
         "digital-expert-test",
         "execution-architecture-triage",
@@ -25,7 +25,7 @@
       "path": "skills/digital-expert-test/SKILL.md",
       "purpose": "Decide whether a competent remote digital expert could attempt a task through available surfaces.",
       "handoffs": [
-        "ai-first-bottleneck",
+        "agentic-engineering-frame",
         "execution-architecture-triage",
         "verification-first-delivery"
       ]
@@ -36,7 +36,7 @@
       "purpose": "Choose deterministic, agentic, or hybrid architecture for a task or workflow.",
       "handoffs": [
         "verification-first-delivery",
-        "ai-first-bottleneck",
+        "agentic-engineering-frame",
         "digital-expert-test"
       ]
     },
@@ -46,7 +46,7 @@
       "purpose": "Define deterministic evidence, probes, validators, and rollback before side effects.",
       "handoffs": [
         "execution-architecture-triage",
-        "ai-first-bottleneck",
+        "agentic-engineering-frame",
         "digital-expert-test"
       ]
     }
@@ -68,17 +68,16 @@
     }
   ],
   "docs": [
-    "docs/ai-first/capability-profile.md",
-    "docs/ai-first/deterministic-vs-agentic.md",
-    "docs/ai-first/operating-model.md"
+    "docs/agentic-engineering/capability-profile.md",
+    "docs/agentic-engineering/deterministic-vs-agentic.md",
+    "docs/agentic-engineering/operating-model.md"
   ],
   "scripts": [
     "scripts/build-pack.sh",
     "scripts/build-pack.ps1",
-    "scripts/inject-ai-first-context.sh",
-    "scripts/inject-ai-first-context.ps1",
+    "scripts/inject-agentic-context.sh",
+    "scripts/inject-agentic-context.ps1",
     "scripts/smoke-test.sh",
     "scripts/smoke-test.ps1"
   ]
 }
-

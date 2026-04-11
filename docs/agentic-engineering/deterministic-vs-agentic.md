@@ -2,6 +2,8 @@
 
 Use this guide when deciding whether a system should be implemented as deterministic code, an agentic LLM workflow, or a hybrid.
 
+This decision should not be driven by the old instinct that cognition is expensive and should be minimized. As intelligence labor gets cheaper, the real question becomes where exact control is required and where adaptive reasoning creates leverage.
+
 ## Default
 
 Start **hybrid** unless the problem is obviously a pure transform or obviously open-ended research.
@@ -65,7 +67,7 @@ In practice, most real systems with tools, APIs, and side effects land in **hybr
 
 ## Bias to use
 
-If a competent remote expert could probably do the work from a computer but the exact path is unclear, do **not** force the whole problem into deterministic code up front. Start with an agentic probe inside a deterministic envelope.
+If a competent remote expert could probably do the work from a computer but the exact path is unclear, do **not** force the whole problem into deterministic code up front just to avoid agentic reasoning. Start with an agentic probe inside a deterministic envelope.
 
 ## Architecture output contract
 

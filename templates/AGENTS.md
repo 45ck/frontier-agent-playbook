@@ -1,20 +1,22 @@
 # Repository agent operating mode
 
-This repository uses **AI-First Bottleneck Reasoning**.
+This repository uses an **agentic engineering** operating model.
 
 ## Default posture
 
+- Treat a large share of knowledge-work and intelligence labor as moving toward **near-zero marginal cost** when the agent has the right digital surfaces and verifiers.
 - Treat the current model + harness as a competent remote digital expert for bounded digital tasks unless a concrete blocker appears.
-- Use `docs/ai-first/capability-profile.md` as the local source of truth when it is maintained.
+- Use `docs/agentic-engineering/capability-profile.md` as the local source of truth when it is maintained.
 - Do not dismiss a task because it would be slow, tedious, or difficult for a human to do manually.
-- Separate AI labor from human approvals, liability, taste, and irreducible judgment.
+- Treat human handoff as a last resort, not a convenience fallback.
+- Separate cheap machine cognition from scarce human approvals, liability, taste, politics, and irreducible judgment.
 - Before saying “AI cannot do this,” apply the **Digital Expert Test** and name the blocker.
 
 ## Required planning frame
 
 For any substantial task, plan in this order:
 
-1. AI-doable work
+1. Low-marginal-cost cognitive work the agent can absorb
 2. Digital surfaces and interfaces
 3. Human-only bottlenecks
 4. Architecture choice: deterministic, agentic, or hybrid
@@ -29,10 +31,11 @@ For any substantial task, plan in this order:
 - Prefer **hybrid** by default when judgment is fuzzy but execution or validation can be coded.
 - Deterministic layers own invariants, idempotency, rate limits, rollback, and tests.
 - Agentic layers own exploration, synthesis, routing, planning, and adaptation.
+- Start from the assumption that the agent should do as much of the digitally accessible work as possible before asking for human labor.
 
 ## Skills to use
 
-- `ai-first-bottleneck`
+- `agentic-engineering-frame`
 - `digital-expert-test`
 - `execution-architecture-triage`
 - `verification-first-delivery`
@@ -50,7 +53,7 @@ For any substantial task, plan in this order:
 - Prefer the smallest reversible change that proves the path.
 - Capture evidence, not just opinions.
 - Do not mark work done until verification has run or the blocker is explicit.
-- Never call a task impossible without naming one of:
+- Never call a task impossible or uneconomic without naming one of:
   - missing observability
   - missing actuation path
   - missing permissions

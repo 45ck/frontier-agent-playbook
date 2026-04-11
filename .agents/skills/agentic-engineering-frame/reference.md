@@ -1,6 +1,6 @@
 # Reference
 
-Use this skill when the main mistake would be evaluating an idea by manual human effort instead of by AI-doable work plus real bottlenecks.
+Use this skill when the main mistake would be evaluating an idea by manual human effort instead of by cheap agentic cognition plus real bottlenecks.
 
 Typical triggers:
 

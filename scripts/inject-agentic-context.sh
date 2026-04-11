@@ -45,7 +45,7 @@ else
 fi
 
 timestamp="$(date +%Y%m%d-%H%M%S)"
-BACKUP_ROOT="${TARGET_REPO}/.ai-first-pack-backups/${timestamp}"
+BACKUP_ROOT="${TARGET_REPO}/.agentic-engineering-pack-backups/${timestamp}"
 made_backup_dir='0'
 
 ensure_backup_dir() {
@@ -154,15 +154,16 @@ if [[ ! -f "${TARGET_REPO}/AGENTS.md" || "$FORCE" == '1' ]]; then
 else
   append_managed_block_if_missing \
     "${TARGET_REPO}/AGENTS.md" \
-    "<!-- BEGIN AI-FIRST OPERATING BLOCK -->" \
-    "<!-- END AI-FIRST OPERATING BLOCK -->" \
-"## AI-First operating mode
+    "<!-- BEGIN AGENTIC ENGINEERING BLOCK -->" \
+    "<!-- END AGENTIC ENGINEERING BLOCK -->" \
+"## Agentic engineering operating mode
 
-- Use \`docs/ai-first/capability-profile.md\` as the local source of truth when it is maintained.
+- Use \`docs/agentic-engineering/capability-profile.md\` as the local source of truth when it is maintained.
 - Before ruling out a task, apply the Digital Expert Test.
 - Before choosing deterministic vs agentic vs hybrid, apply \`execution-architecture-triage\`.
+- Treat human handoff as a last resort after named blockers.
 - Prefer named blockers over generic capability pessimism.
-- Return: AI-doable work, digital surfaces, human bottlenecks, architecture choice, verification plan, next action."
+- Return: low-marginal-cost cognitive work, digital surfaces, human bottlenecks, architecture choice, verification plan, next action."
 fi
 
 # CLAUDE.md
@@ -175,8 +176,8 @@ else
   ensure_claude_import "${TARGET_REPO}/CLAUDE.md"
   append_managed_block_if_missing \
     "${TARGET_REPO}/CLAUDE.md" \
-    "<!-- BEGIN CLAUDE AI-FIRST BLOCK -->" \
-    "<!-- END CLAUDE AI-FIRST BLOCK -->" \
+    "<!-- BEGIN CLAUDE AGENTIC ENGINEERING BLOCK -->" \
+    "<!-- END CLAUDE AGENTIC ENGINEERING BLOCK -->" \
 "## Claude Code specifics
 
 - Keep \`CLAUDE.md\` short and move procedures to \`.claude/skills/\`.
@@ -185,7 +186,7 @@ else
 fi
 
 cat <<EOF
-Installed AI-first repo pack into:
+Installed agentic engineering repo pack into:
 
   ${TARGET_REPO}
 
@@ -193,7 +194,7 @@ Backups:
   ${BACKUP_ROOT}
 
 Next steps:
-  1. Update docs/ai-first/capability-profile.md
+  1. Update docs/agentic-engineering/capability-profile.md
   2. Fill any TODO commands left in AGENTS.md
   3. Try:
      - Use execution-architecture-triage for this task.

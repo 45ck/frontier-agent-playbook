@@ -25,7 +25,14 @@ Get-ChildItem -Path $skillsRoot -Directory | ForEach-Object {
     New-Item -ItemType Directory -Force -Path $agentsTarget | Out-Null
     New-Item -ItemType Directory -Force -Path $claudeTarget | Out-Null
 
-    Copy-Item -Recurse -Force (Join-Path $sourceDir "*") $agentsTarget
+    Get-ChildItem -LiteralPath $sourceDir -File | ForEach-Object {
+        Copy-Item -Force $_.FullName $agentsTarget
+    }
+
+    Get-ChildItem -LiteralPath $sourceDir -Directory | ForEach-Object {
+        Copy-Item -Recurse -Force $_.FullName $agentsTarget
+    }
+
     Copy-Item -Force (Join-Path $sourceDir "SKILL.md") (Join-Path $claudeTarget "SKILL.md")
 
     $referencePath = Join-Path $sourceDir "reference.md"
@@ -38,4 +45,3 @@ Copy-Item -Recurse -Force (Join-Path $PackRoot "agents\claude\*") $claudeAgentsD
 Copy-Item -Recurse -Force (Join-Path $PackRoot "agents\codex\*") $codexAgentsDir
 
 Write-Output "Packaged mirrors rebuilt."
-

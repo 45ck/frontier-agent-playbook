@@ -42,7 +42,7 @@ function Resolve-TargetRepo {
 
 $TargetRepo = Resolve-TargetRepo -PathInput $TargetPath
 $timestamp = Get-Date -Format "yyyyMMdd-HHmmss"
-$BackupRoot = Join-Path $TargetRepo ".ai-first-pack-backups\$timestamp"
+$BackupRoot = Join-Path $TargetRepo ".agentic-engineering-pack-backups\$timestamp"
 $script:MadeBackupDir = $false
 
 function Ensure-BackupDir {
@@ -169,16 +169,17 @@ if ((-not (Test-Path $targetAgents)) -or $Force) {
 } else {
     Append-ManagedBlockIfMissing `
         -FilePath $targetAgents `
-        -BeginMarker "<!-- BEGIN AI-FIRST OPERATING BLOCK -->" `
-        -EndMarker "<!-- END AI-FIRST OPERATING BLOCK -->" `
+        -BeginMarker "<!-- BEGIN AGENTIC ENGINEERING BLOCK -->" `
+        -EndMarker "<!-- END AGENTIC ENGINEERING BLOCK -->" `
         -BlockText @'
-## AI-First operating mode
+## Agentic engineering operating mode
 
-- Use `docs/ai-first/capability-profile.md` as the local source of truth when it is maintained.
+- Use `docs/agentic-engineering/capability-profile.md` as the local source of truth when it is maintained.
 - Before ruling out a task, apply the Digital Expert Test.
 - Before choosing deterministic vs agentic vs hybrid, apply `execution-architecture-triage`.
+- Treat human handoff as a last resort after named blockers.
 - Prefer named blockers over generic capability pessimism.
-- Return: AI-doable work, digital surfaces, human bottlenecks, architecture choice, verification plan, next action.
+- Return: low-marginal-cost cognitive work, digital surfaces, human bottlenecks, architecture choice, verification plan, next action.
 '@
 }
 
@@ -191,8 +192,8 @@ if ((-not (Test-Path $targetClaude)) -or $Force) {
     Ensure-ClaudeImport -FilePath $targetClaude
     Append-ManagedBlockIfMissing `
         -FilePath $targetClaude `
-        -BeginMarker "<!-- BEGIN CLAUDE AI-FIRST BLOCK -->" `
-        -EndMarker "<!-- END CLAUDE AI-FIRST BLOCK -->" `
+        -BeginMarker "<!-- BEGIN CLAUDE AGENTIC ENGINEERING BLOCK -->" `
+        -EndMarker "<!-- END CLAUDE AGENTIC ENGINEERING BLOCK -->" `
         -BlockText @'
 ## Claude Code specifics
 
@@ -203,7 +204,7 @@ if ((-not (Test-Path $targetClaude)) -or $Force) {
 }
 
 @"
-Installed AI-first repo pack into:
+Installed agentic engineering repo pack into:
 
   $TargetRepo
 
@@ -211,7 +212,7 @@ Backups:
   $BackupRoot
 
 Next steps:
-  1. Update docs/ai-first/capability-profile.md
+  1. Update docs/agentic-engineering/capability-profile.md
   2. Fill any TODO commands left in AGENTS.md
   3. Try:
      - Use execution-architecture-triage for this task.
