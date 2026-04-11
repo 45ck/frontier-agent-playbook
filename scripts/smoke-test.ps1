@@ -1,14 +1,14 @@
 $ErrorActionPreference = "Stop"
 
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
-$TempRoot = Join-Path ([System.IO.Path]::GetTempPath()) ("agentic-engineering-repo-pack-" + [guid]::NewGuid().ToString("N"))
+$TempRoot = Join-Path ([System.IO.Path]::GetTempPath()) ("frontier-model-context-pack-" + [guid]::NewGuid().ToString("N"))
 $TargetRepo = Join-Path $TempRoot "target-repo"
 
 try {
     New-Item -ItemType Directory -Force -Path $TargetRepo | Out-Null
     & (Join-Path $ScriptDir "build-pack.ps1")
     git -C $TargetRepo init | Out-Null
-    & (Join-Path $ScriptDir "inject-agentic-context.ps1") `
+    & (Join-Path $ScriptDir "inject-frontier-context.ps1") `
         -TargetPath $TargetRepo `
         -BuildCommand "npm run build" `
         -TestCommand "npm test" `
@@ -18,8 +18,9 @@ try {
     $requiredFiles = @(
         "AGENTS.md",
         "CLAUDE.md",
-        "docs\agentic-engineering\operating-model.md",
-        ".agents\skills\agentic-engineering-frame\SKILL.md",
+        "docs\frontier-model-context\operating-model.md",
+        "docs\frontier-model-context\benchmark-signals.md",
+        ".agents\skills\frontier-model-context\SKILL.md",
         ".claude\agents\strategy-architect.md",
         ".codex\agents\strategy_architect.toml"
     )

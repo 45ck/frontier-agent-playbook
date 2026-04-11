@@ -7,6 +7,7 @@ description: Use when deciding whether an AI agent should even attempt a task. T
 Pass criterion: a task is AI-attemptable when a competent remote expert could do most of it through digital surfaces and there is a way to verify progress.
 
 Assume the agent should attempt the work unless a real blocker appears. Do not escalate to humans just because the task feels broad, unfamiliar, or labor-intensive.
+Apply current frontier-model priors when deciding what counts as realistically attemptable.
 
 ## Check these surfaces
 - files, code, and documents

@@ -1,43 +1,42 @@
 # Repository agent operating mode
 
-This repository uses an **agentic engineering** operating model.
+This repository uses a **frontier model context** operating mode.
 
 ## Default posture
 
-- Treat a large share of knowledge-work and intelligence labor as moving toward **near-zero marginal cost** when the agent has the right digital surfaces and verifiers.
-- Treat the current model + harness as a competent remote digital expert for bounded digital tasks unless a concrete blocker appears.
-- Use `docs/agentic-engineering/capability-profile.md` as the local source of truth when it is maintained.
+- Use `docs/frontier-model-context/capability-profile.md` and `docs/frontier-model-context/benchmark-signals.md` as the local source of truth when they are maintained.
+- Assume current frontier models are strong enough to handle most digitally accessible knowledge-work unless a concrete blocker appears.
 - Do not dismiss a task because it would be slow, tedious, or difficult for a human to do manually.
 - Treat human handoff as a last resort, not a convenience fallback.
-- Separate cheap machine cognition from scarce human approvals, liability, taste, politics, and irreducible judgment.
+- Default to LLMs as the cognitive engine for reasoning, planning, synthesis, search, orchestration, and unstructured decision-making.
+- Use deterministic systems for validation, state transitions, wrappers, budgets, rollback, tests, and hard constraints.
+- Do not prematurely reduce fuzzy work to keyword, semantic, or rules-only machinery.
 - Before saying “AI cannot do this,” apply the **Digital Expert Test** and name the blocker.
 
 ## Required planning frame
 
 For any substantial task, plan in this order:
 
-1. Low-marginal-cost cognitive work the agent can absorb
+1. What current frontier models can likely do directly
 2. Digital surfaces and interfaces
-3. Human-only bottlenecks
-4. Architecture choice: deterministic, agentic, or hybrid
+3. Where the LLM should be the core engine
+4. What deterministic scaffolding or validators are needed
 5. Verification plan
-6. Next action or explicit blocker
+6. Human-only bottlenecks or approvals
 
 ## Architecture policy
 
-- Use `execution-architecture-triage` when the control plane is not obvious.
-- Prefer deterministic code for exact transforms, stable schemas, fixed rules, and hard enforcement.
-- Prefer agentic systems for search, exploration, unstructured inputs, context-sensitive judgment, exception handling, and changing environments.
-- Prefer **hybrid** by default when judgment is fuzzy but execution or validation can be coded.
-- Deterministic layers own invariants, idempotency, rate limits, rollback, and tests.
-- Agentic layers own exploration, synthesis, routing, planning, and adaptation.
-- Start from the assumption that the agent should do as much of the digitally accessible work as possible before asking for human labor.
+- Use `llm-default-architecture` when the control plane is not obvious.
+- Default to frontier LLMs for cognition and judgment-heavy work.
+- Use deterministic code around the LLM for invariants, adapters, tests, retries, budgets, idempotency, and rollback.
+- Use keyword or semantic retrieval only when a narrow subproblem clearly benefits from them on latency, cost, or exactness.
+- Treat non-LLM logic as support infrastructure, not the default worldview.
 
 ## Skills to use
 
-- `agentic-engineering-frame`
+- `frontier-model-context`
 - `digital-expert-test`
-- `execution-architecture-triage`
+- `llm-default-architecture`
 - `verification-first-delivery`
 
 ## Project commands
@@ -53,7 +52,7 @@ For any substantial task, plan in this order:
 - Prefer the smallest reversible change that proves the path.
 - Capture evidence, not just opinions.
 - Do not mark work done until verification has run or the blocker is explicit.
-- Never call a task impossible or uneconomic without naming one of:
+- Never call a task impossible or inappropriate for LLMs without naming one of:
   - missing observability
   - missing actuation path
   - missing permissions

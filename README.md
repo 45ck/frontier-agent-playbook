@@ -1,30 +1,32 @@
-# agentic-engineering-repo-pack
+# frontier-model-context-pack
 
-A platform-neutral repository scaffold for teams working in an agentic-engineering mode with Codex CLI and Claude Code.
+A platform-neutral repository scaffold for giving frontier LLMs repo-local context about current model capability, benchmark signals, and the maintainer's operating assumptions.
 
-The point of this pack is not "AI first" as a slogan. The point is to help a repo reason clearly about a new engineering constraint:
+The point of this pack is not generic methodology branding. The point is to teach the model something like:
 
-- a large share of knowledge-work and intelligence labor is moving toward near-zero marginal cost
-- the real bottlenecks move to access, interfaces, permissions, verification, governance, and irreversible side effects
-- most useful systems are therefore not pure software and not pure agents, but hybrid systems with deterministic control around agentic work
-- human handoff should be a last resort after a specific blocker is named, not the default response to uncertainty or effort
+- current frontier models are much stronger than stale assistant priors assume
+- a lot of digitally accessible knowledge-work should default to LLM-based execution
+- benchmark and eval signals should calibrate what the model should attempt
+- deterministic code, keyword logic, and semantic pipelines are supporting mechanisms, not the default cognitive engine
+- humans are the last resort for real blockers, approvals, or irreducible offline constraints
 
-This pack packages that operating model into reusable templates, repo-local skills, supporting docs, and custom agent definitions that can be injected into a project.
+This pack packages that context into reusable templates, repo-local skills, supporting docs, and custom agent definitions that can be injected into a project.
 
 ## Included skills
 
-- `agentic-engineering-frame`
+- `frontier-model-context`
 - `digital-expert-test`
-- `execution-architecture-triage`
+- `llm-default-architecture`
 - `verification-first-delivery`
 
 ## Features
 
 - Keeps canonical source material in `skills/`, `templates/`, and `agents/`
 - Mirrors packaged output into `.agents/`, `.claude/`, and `.codex/`
-- Scaffolds repo-local agentic-engineering context instead of installing global-only skills
+- Scaffolds repo-local frontier-model context instead of installing global-only skills
 - Ships both Bash and PowerShell injectors
-- Includes repo-local docs under `docs/agentic-engineering/`
+- Includes repo-local docs under `docs/frontier-model-context/`
+- Includes benchmark and capability-prior docs to calibrate model expectations
 - Includes sync and smoke-test scripts so the pack stays maintainable
 
 ## Quick start
@@ -32,7 +34,7 @@ This pack packages that operating model into reusable templates, repo-local skil
 ### PowerShell
 
 ```powershell
-.\scripts\inject-agentic-context.ps1 `
+.\scripts\inject-frontier-context.ps1 `
   -TargetPath "D:\path\to\repo" `
   -BuildCommand "pnpm build" `
   -TestCommand "pnpm test" `
@@ -43,7 +45,7 @@ This pack packages that operating model into reusable templates, repo-local skil
 ### Bash
 
 ```bash
-./scripts/inject-agentic-context.sh /path/to/repo \
+./scripts/inject-frontier-context.sh /path/to/repo \
   --build "pnpm build" \
   --test "pnpm test" \
   --lint "pnpm lint" \
@@ -65,11 +67,12 @@ Unlike the pure skill-pack repos, this pack is meant to scaffold a target reposi
 
 ## Core ideas
 
-- Marginal cost of a lot of knowledge-work is collapsing. Planning should not assume every unit of investigation, drafting, synthesis, or coding requires scarce human effort.
-- Agents should attempt broadly across domains when the work is digitally accessible. The default stance is to try, probe, verify, and iterate before escalating to humans.
-- Agentic engineering is about designing the control system around that cheap cognition: access paths, tool surfaces, deterministic envelopes, verifiers, rollback, and human approval boundaries.
-- Human effort still matters, but it concentrates around goals, accountability, taste, risk acceptance, and irreducible physical-world or political constraints.
-- Architecture choices should be made on system behavior and control requirements, not on stale assumptions about what an agent "probably can't do."
+- Use current frontier-model priors, not stale chatbot priors.
+- Treat benchmark and eval signals as calibration input for what the model should attempt.
+- Default to LLMs for cognition, reasoning, planning, synthesis, investigation, orchestration, and fuzzy decision-making.
+- Use deterministic systems for wrappers, validation, state, budgets, retries, tests, rollback, and hard constraints.
+- Do not collapse a fuzzy problem into keyword, semantic, or rules-only machinery unless there is a narrow reason those methods are clearly better.
+- Escalate to humans only for named blockers, approvals, liability, politics, taste, or physical-world dependence.
 
 ## Repo structure
 
@@ -78,13 +81,13 @@ skills/                              canonical skill source
 templates/                           canonical AGENTS.md and CLAUDE.md templates
 agents/claude/                       canonical Claude custom agents
 agents/codex/                        canonical Codex custom agents
-docs/agentic-engineering/            maintainer-facing operating docs
+docs/frontier-model-context/         maintainer-facing operating docs
 .agents/skills/                      packaged Codex-format skills
 .claude/skills/                      packaged Claude-format skills
 .claude/agents/                      packaged Claude custom agents
 .codex/agents/                       packaged Codex custom agents
 scripts/build-pack.*                 sync packaged mirrors from canonical source
-scripts/inject-agentic-context.*     inject the pack into a target repo
+scripts/inject-frontier-context.*    inject the pack into a target repo
 scripts/smoke-test.*                 verify the injector on a temporary repo
 pack.yaml                            pack metadata and skill index
 ```
@@ -96,8 +99,8 @@ This repository is released under the MIT License. All files in this repo are in
 ## Usage prompts
 
 ```text
-Use execution-architecture-triage for this feature plan.
+Use frontier-model-context before deciding what the model should or should not attempt.
+Use llm-default-architecture for this feature plan.
 Apply digital-expert-test before rejecting this automation idea.
-Use strategy_architect to decide whether this should be deterministic, agentic, or hybrid.
-Use strategy-architect to map the repo and propose the highest-leverage automation slice.
+Use strategy_architect to map the repo and propose the highest-leverage automation slice.
 ```

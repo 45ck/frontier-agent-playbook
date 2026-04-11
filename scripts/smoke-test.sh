@@ -11,7 +11,7 @@ trap 'rm -rf "${TEMP_ROOT}"' EXIT
 "${SCRIPT_DIR}/build-pack.sh"
 mkdir -p "${TARGET_REPO}"
 git -C "${TARGET_REPO}" init >/dev/null
-"${SCRIPT_DIR}/inject-agentic-context.sh" "${TARGET_REPO}" \
+"${SCRIPT_DIR}/inject-frontier-context.sh" "${TARGET_REPO}" \
   --build "npm run build" \
   --test "npm test" \
   --lint "npm run lint" \
@@ -19,8 +19,9 @@ git -C "${TARGET_REPO}" init >/dev/null
 
 test -f "${TARGET_REPO}/AGENTS.md"
 test -f "${TARGET_REPO}/CLAUDE.md"
-test -f "${TARGET_REPO}/docs/agentic-engineering/operating-model.md"
-test -f "${TARGET_REPO}/.agents/skills/agentic-engineering-frame/SKILL.md"
+test -f "${TARGET_REPO}/docs/frontier-model-context/operating-model.md"
+test -f "${TARGET_REPO}/docs/frontier-model-context/benchmark-signals.md"
+test -f "${TARGET_REPO}/.agents/skills/frontier-model-context/SKILL.md"
 test -f "${TARGET_REPO}/.claude/agents/strategy-architect.md"
 test -f "${TARGET_REPO}/.codex/agents/strategy_architect.toml"
 grep -q "Build: npm run build" "${TARGET_REPO}/AGENTS.md"

@@ -1,5 +1,0 @@
-interface:
-  display_name: "Execution Architecture Triage"
-  short_description: "Choose deterministic code, agentic LLM, or hybrid."
-policy:
-  allow_implicit_invocation: true

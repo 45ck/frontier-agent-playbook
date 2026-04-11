@@ -1,5 +1,0 @@
-interface:
-  display_name: "Agentic Engineering Frame"
-  short_description: "Reason about work when cognition is cheap and the bottlenecks are surfaces, control, and verification."
-policy:
-  allow_implicit_invocation: true

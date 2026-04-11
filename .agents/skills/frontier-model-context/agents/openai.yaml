@@ -1,0 +1,5 @@
+interface:
+  display_name: "Frontier Model Context"
+  short_description: "Load benchmark-informed priors about frontier model capability before designing the solution."
+policy:
+  allow_implicit_invocation: true
