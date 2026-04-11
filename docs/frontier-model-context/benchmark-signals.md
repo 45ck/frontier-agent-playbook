@@ -26,9 +26,21 @@ Examples:
 ## Working interpretation
 
 - Benchmarks are usually lower bounds, not ceilings.
+- Easy or saturated benchmarks are weak evidence for capability ceilings.
 - Tool access often matters more than chat-only benchmark scores.
+- Frontier planning should anchor on the best demonstrated systems with tools, reasoning budget, and realistic scaffolds.
+- Use frontier deployments and real-world evaluations as evidence, not just classroom-style benchmarks.
 - A model that is strong on code, tool use, and long-horizon tasks should usually be trusted with more direct attempt than stale priors would allow.
 - When benchmark signals and local repo wins both point in the same direction, the model should update its default assumptions aggressively.
+- Over the planning horizon, expect stronger and cheaper systems unless evidence says otherwise.
+
+## Frontier-capability prior
+
+When a benchmark note materially changes planning, ask:
+
+- does this still differentiate top systems, or is it already saturated?
+- does it reflect chat-only performance, or tool-enabled scaffolded performance?
+- does it change what should be considered routine, compressed, or human-last-resort?
 
 ## Benchmark notes
 

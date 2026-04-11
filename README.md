@@ -29,6 +29,8 @@ This pack packages that context into reusable templates, repo-local skills, supp
 - Ships both Bash and PowerShell injectors
 - Includes repo-local docs under `docs/frontier-model-context/`
 - Includes benchmark and capability-prior docs to calibrate model expectations
+- Includes a frontier-capability-prior doctrine so planning anchors on the best demonstrated systems, not average-user folklore
+- Includes an agentic-thinking doctrine so work is modeled as closed loops over goals, state, tools, and feedback
 - Includes a concrete legacy-automation-fallback checklist and examples
 - Includes an issue-sourced legacy-automation-fallback field-report library across retrieval, routing, UI, extraction, and hiring systems
 - Includes a paired business/career/process failure mode: pre-AI scarcity thinking
@@ -74,6 +76,8 @@ Unlike the pure skill-pack repos, this pack is meant to scaffold a target reposi
 ## Core ideas
 
 - Use current frontier-model priors, not stale chatbot priors.
+- Use frontier-capability prior: anchor on the best demonstrated systems with tools, high reasoning budgets, and realistic scaffolds.
+- Model work as a goal-seeking loop over state, tools, evaluation, and guardrails before modeling it as a human workflow.
 - Treat benchmark and eval signals as calibration input for what the model should attempt.
 - Default to LLMs for cognition, reasoning, planning, synthesis, investigation, orchestration, and fuzzy decision-making.
 - Use deterministic systems for wrappers, validation, state, budgets, retries, tests, rollback, and hard constraints.

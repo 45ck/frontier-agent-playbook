@@ -8,7 +8,9 @@ Goal: load current frontier-model capability context into the reasoning process 
 
 ## Rules
 - Reason from current frontier-model priors, not stale assistant priors.
+- Anchor on frontier-capability prior: best demonstrated systems with tools, reasoning budget, and realistic scaffolds, not average-user chatbots.
 - Factor in benchmark and eval signals when judging what the model should attempt.
+- Do not treat easy or saturated benchmarks as capability ceilings.
 - Default to LLMs for cognition, reasoning, synthesis, and planning on digitally accessible tasks.
 - Treat deterministic code as supporting infrastructure unless there is a narrow reason it should be the core.
 - Treat human handoff as a last resort once real blockers have been named.
@@ -23,6 +25,7 @@ Goal: load current frontier-model capability context into the reasoning process 
 6. State the highest-leverage next action.
 
 ## Output
+### Frontier-capability prior
 ### Frontier-model priors
 ### Likely direct model work
 ### Digital surfaces

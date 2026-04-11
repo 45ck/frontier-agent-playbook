@@ -92,8 +92,10 @@
     }
   ],
   "docs": [
+    "docs/frontier-model-context/agentic-thinking.md",
     "docs/frontier-model-context/capability-profile.md",
     "docs/frontier-model-context/benchmark-signals.md",
+    "docs/frontier-model-context/frontier-capability-prior.md",
     "docs/frontier-model-context/legacy-automation-fallback.md",
     "docs/frontier-model-context/legacy-automation-fallback-field-reports.md",
     "docs/frontier-model-context/llm-first-system-design.md",

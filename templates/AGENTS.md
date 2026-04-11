@@ -5,6 +5,8 @@ This repository uses a **frontier model context** operating mode.
 ## Default posture
 
 - Use `docs/frontier-model-context/capability-profile.md` and `docs/frontier-model-context/benchmark-signals.md` as the local source of truth when they are maintained.
+- Use frontier-capability prior: anchor on the best demonstrated frontier systems with tools and realistic scaffolds, not average-user chatbot behavior.
+- Model substantial work as a goal-directed loop over state, tools, evaluation, and guardrails, not as a fixed human role workflow by default.
 - Assume current frontier models are strong enough to handle most digitally accessible knowledge-work unless a concrete blocker appears.
 - Do not dismiss a task because it would be slow, tedious, or difficult for a human to do manually.
 - Treat human handoff as a last resort, not a convenience fallback.
@@ -31,6 +33,7 @@ For any substantial task, plan in this order:
 - Use `llm-default-architecture` when the control plane is not obvious.
 - Default to frontier LLMs for cognition and judgment-heavy work.
 - Use deterministic code around the LLM for invariants, adapters, tests, retries, budgets, idempotency, and rollback.
+- Ask what loop should pursue the objective before asking what human workflow would normally exist.
 - Use keyword or semantic retrieval only when a narrow subproblem clearly benefits from them on latency, cost, or exactness.
 - Treat non-LLM logic as support infrastructure, not the default worldview.
 - If a design feels like "old automation with an LLM wrapper", run `legacy-automation-fallback`.

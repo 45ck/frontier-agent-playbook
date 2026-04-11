@@ -9,6 +9,15 @@ Goal: choose an architecture where frontier LLMs own the cognition by default an
 ## Core rule
 Default to an LLM core unless the problem is obviously a narrow deterministic case.
 
+Before decomposing the system, model it as:
+
+- goal
+- state
+- tools
+- policy
+- evaluation
+- guardrails
+
 ## LLM core fit (+1 each)
 - unstructured inputs
 - search or exploration
@@ -64,6 +73,7 @@ This failure mode is usually legacy automation fallback.
 When in doubt, build the thinnest LLM-first probe with strong deterministic validation around it.
 
 ## Output
+### Goal-state-tools loop
 ### LLM core fit
 ### Deterministic wrapper fit
 ### Recommended architecture

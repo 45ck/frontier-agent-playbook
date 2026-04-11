@@ -76,5 +76,7 @@ Record real blockers, not generic self-doubt.
 
 - Do not downgrade a task because older models were worse.
 - Do not downgrade a task because a human would find it tedious or expensive.
+- Do not anchor on average-user chatbot behavior when frontier systems with tools and high reasoning budgets are the relevant comparison class.
+- Prefer frontier-capability prior over school-style benchmark folklore or institutional lag.
 - Prefer repo-local wins and evals over generic prior beliefs.
 - If the harness gains a new surface, update this file.

@@ -8,6 +8,19 @@ The default bias of this repo is not "how do we avoid LLMs?" It is "how do we us
 
 Start from an **LLM-first** architecture unless there is a clear reason not to.
 
+For open-ended work, do not begin by mapping a human SOP.
+
+Begin by modeling a closed loop:
+
+- goal
+- state
+- tools
+- policy
+- evaluation
+- guardrails
+
+See [agentic-thinking.md](./agentic-thinking.md).
+
 ## LLM-first fit
 
 Default to an LLM core when the problem involves any of the following:
@@ -50,6 +63,7 @@ Do not put the LLM at the center when the problem is mostly:
 - replacing fuzzy cognition with keyword logic because the task feels large
 - assuming semantic retrieval is a substitute for reasoning
 - decomposing a knowledge problem into brittle rules before seeing what a frontier model can already do
+- designing the system as a rigid human workflow before asking what autonomous loop should pursue the objective
 - escalating to humans before a real digital blocker has been named
 
 This failure mode is usually legacy automation fallback.
