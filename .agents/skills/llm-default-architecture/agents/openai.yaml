@@ -1,5 +1,0 @@
-interface:
-  display_name: "LLM-Default Architecture"
-  short_description: "Make frontier LLMs the default cognitive engine and add deterministic support around them."
-policy:
-  allow_implicit_invocation: true

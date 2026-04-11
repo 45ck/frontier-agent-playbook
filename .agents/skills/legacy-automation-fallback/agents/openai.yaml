@@ -1,6 +1,0 @@
-interface:
-  display_name: "Legacy Automation Fallback"
-  short_description: "Detect when LLM-native work is being collapsed into old deterministic automation patterns."
-policy:
-  allow_implicit_invocation: true
-

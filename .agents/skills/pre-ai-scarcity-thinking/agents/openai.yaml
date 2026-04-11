@@ -1,6 +1,0 @@
-interface:
-  display_name: "Pre-AI Scarcity Thinking"
-  short_description: "Detect capability-lagged business, career, and process advice built on outdated human-labor assumptions."
-policy:
-  allow_implicit_invocation: true
-

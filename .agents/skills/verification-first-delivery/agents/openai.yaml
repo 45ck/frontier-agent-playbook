@@ -1,5 +1,0 @@
-interface:
-  display_name: "Verification-First Delivery"
-  short_description: "Add deterministic evidence, validators, and rollback to agentic work."
-policy:
-  allow_implicit_invocation: true

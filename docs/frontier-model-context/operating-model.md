@@ -2,7 +2,7 @@
 
 This repository treats frontier-model context as the thing that should shape the agent's behavior.
 
-The working assumption is that the maintainer may have a better, newer view of model capability than the model's baked-in priors. This pack exists to load that view into the repo so the agent reasons from the right baseline.
+The working assumption is that the maintainer may have a better, newer view of model capability than the model's baked-in priors. This repo exists to hold that view in a copyable form so downstream agents reason from the right baseline.
 
 The baseline is:
 

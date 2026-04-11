@@ -1,35 +1,57 @@
 # frontier-model-context-pack
 
-Repo-local operating doctrine for frontier agents.
+Canonical doctrine and skills for frontier agents.
 
-This repository installs a way of thinking into a codebase:
+This repo is intentionally simple.
 
-- reason from the frontier, not stale chatbot priors
+It is not a framework, marketplace, or heavy scaffold. It is a source repo for the files you actually want to carry into projects so their agents inherit the right operating assumptions.
+
+The core teachings are:
+
+- use frontier-capability prior, not stale chatbot priors
 - model work as a goal-seeking loop, not a human org chart
 - default to LLM cognition for digitally accessible work
 - treat deterministic code as control architecture around the loop
-- detect when designs fall back into brittle old automation
+- detect when designs collapse into brittle old automation
+- detect when business or career advice still assumes old labor bottlenecks
 
-The shortest version is:
+## What This Repo Is
 
-> Human-system thinking asks who should do the work.  
-> Agent-system thinking asks what loop should pursue the work.
+This repo exists to hold a small set of reusable doctrine files and skills:
 
-This pack exists so Codex, Claude Code, and similar agents inherit those assumptions inside a repo instead of drifting back to weak-agent, deterministic-first, or human-first defaults.
+- root copy-ready files such as `AGENTS.md`, `CLAUDE.md`, `AGENT_INSTRUCTIONS.md`, and `llms.txt`
+- doctrine docs under `docs/frontier-model-context/`
+- a small skills set under `skills/`
 
-## What This Is
+The intended use is simple:
 
-This is a scaffold pack for installing a frontier-agent operating model into a repository.
+1. copy the root instruction files into a project
+2. copy the relevant doctrine docs if needed
+3. copy the relevant skills if the project uses them
 
-It gives a project:
+No build step is required.
 
-- repo-local doctrine docs
-- repo-local skills
-- cross-tool `AGENTS.md` / `CLAUDE.md` templates
-- Codex and Claude strategy agents
-- inject/build/smoke scripts
+## What It Is Not
 
-It is not just "context." It is a control-plane opinion about how frontier agents should reason, design systems, and decide what remains scarce.
+This repo is not trying to be:
+
+- a plugin marketplace
+- a skills registry
+- an AGENTS.md composition tool
+- a vendor-specific rules pack
+- a large multi-agent framework
+
+There are adjacent repos that cover those spaces well:
+
+- [`anthropics/skills`](https://github.com/anthropics/skills)
+- [`numman-ali/n-skills`](https://github.com/numman-ali/n-skills)
+- [`levnikolaevich/claude-code-skills`](https://github.com/levnikolaevich/claude-code-skills)
+- [`ivawzh/agents-md`](https://github.com/ivawzh/agents-md)
+- [`ai-infra-curriculum/ai-agent-guidebook`](https://github.com/ai-infra-curriculum/ai-agent-guidebook)
+- [`wshobson/agents`](https://github.com/wshobson/agents)
+- [`neondatabase/ai-rules`](https://github.com/neondatabase/ai-rules)
+
+This repo is different because it is doctrine-first and copy-into-project first.
 
 ## Core Doctrines
 
@@ -44,46 +66,6 @@ The main doctrine pages are:
 - [llm-first-system-design](./docs/frontier-model-context/llm-first-system-design.md)
 - [operating-model](./docs/frontier-model-context/operating-model.md)
 
-In compact form, the doctrine says:
-
-- plan from the best demonstrated frontier systems, not average-user folklore
-- design substantial work as goal, state, tools, policy, evaluation, and guardrails
-- let the model own cognition unless there is a narrow reason not to
-- keep deterministic systems for invariants, validation, state, rollback, budgets, and tests
-- escalate to humans for named blockers, approvals, risk thresholds, or physical-world constraints
-
-## What It Corrects
-
-This repo is designed to correct three recurring failures:
-
-1. `legacy-automation-fallback`
-   LLM-native work collapses back into keyword routing, branch tables, brittle selectors, and canned templates.
-
-2. `pre-ai-scarcity-thinking`
-   Business and career advice still assumes the old clerical execution layer is where value lives.
-
-3. weak capability priors
-   Planning anchors on average public chatbot behavior instead of the frontier.
-
-## What Makes It Different
-
-There are adjacent repos in this space, but they usually do only one slice of this problem:
-
-- skill marketplaces and plugin catalogs such as [`n-skills`](https://github.com/numman-ali/n-skills) and [`claude-code-skills`](https://github.com/levnikolaevich/claude-code-skills)
-- AGENTS/CLAUDE composition tooling such as [`agents-md`](https://github.com/ivawzh/agents-md)
-- general guidebooks such as [`ai-agent-guidebook`](https://github.com/ai-infra-curriculum/ai-agent-guidebook)
-- vendor-specific rule or plugin kits such as [`ai-rules`](https://github.com/neondatabase/ai-rules)
-- agent and orchestration collections such as [`wshobson/agents`](https://github.com/wshobson/agents)
-
-This repo is different in two ways:
-
-- it is repo-scaffold first, not marketplace first
-- it centers doctrine, not just packaging
-
-The point is not merely to install more skills.
-
-The point is to install the operating assumptions you want frontier agents to use when they look at work, workflows, careers, systems, and automation opportunities.
-
 ## Included Skills
 
 - `frontier-model-context`
@@ -93,86 +75,51 @@ The point is to install the operating assumptions you want frontier agents to us
 - `llm-default-architecture`
 - `verification-first-delivery`
 
-## What It Installs
+## Repo Shape
 
 ```text
-skills/                              canonical skill source
-templates/                           canonical AGENTS.md and CLAUDE.md templates
-agents/claude/                       canonical Claude custom agents
-agents/codex/                        canonical Codex custom agents
-docs/frontier-model-context/         doctrine and calibration docs
-.agents/skills/                      packaged Codex-format skills
-.claude/skills/                      packaged Claude-format skills
-.claude/agents/                      packaged Claude custom agents
-.codex/agents/                       packaged Codex custom agents
-scripts/build-pack.*                 rebuild packaged mirrors
-scripts/inject-frontier-context.*    inject doctrine into a target repo
-scripts/smoke-test.*                 verify pack install behavior
-pack.yaml                            pack metadata and index
+AGENTS.md                           copy-ready repo instructions
+CLAUDE.md                           copy-ready Claude entrypoint
+AGENT_INSTRUCTIONS.md               longer canonical doctrine summary
+llms.txt                            machine-friendly repo summary
+docs/frontier-model-context/        doctrine and reference material
+skills/                             small reusable skill set
+LICENSE                             MIT license
 ```
 
-## Quick Start
+## How To Use It
 
-### PowerShell
+### Minimum downstream copy
 
-```powershell
-.\scripts\inject-frontier-context.ps1 `
-  -TargetPath "D:\path\to\repo" `
-  -BuildCommand "pnpm build" `
-  -TestCommand "pnpm test" `
-  -LintCommand "pnpm lint" `
-  -TypecheckCommand "pnpm typecheck"
-```
+Copy these into a target repo:
 
-### Bash
+- `AGENTS.md`
+- `CLAUDE.md` if the repo uses Claude Code
+- `AGENT_INSTRUCTIONS.md` if you want the longer doctrine nearby
+- `llms.txt` if you want a machine-readable summary
 
-```bash
-./scripts/inject-frontier-context.sh /path/to/repo \
-  --build "pnpm build" \
-  --test "pnpm test" \
-  --lint "pnpm lint" \
-  --typecheck "pnpm typecheck"
-```
+### Optional downstream copy
 
-If you omit commands, the templates keep TODO placeholders so the repo can be filled in later.
+Copy any of:
 
-## When To Use This
+- selected files from `docs/frontier-model-context/`
+- selected skills from `skills/`
 
-Use this pack when you want agents in a repo to default to:
+### Rule of thumb
 
-- frontier capability priors
-- agent-loop system design
-- LLM-first architecture for fuzzy work
-- explicit anti-fallback checks
-- verification before irreversible action
+Do not copy everything by reflex.
 
-It is a good fit when:
-
-- the repo will be worked on by Codex, Claude Code, or multiple agent tools
-- you want repo-local doctrine instead of relying on user-global setup
-- you want agents to challenge stale human-first assumptions
-- you want the project to encode what remains scarce after routine cognition gets cheaper
-
-## When Not To Use This
-
-Do not use this pack if you only want:
-
-- a generic skills marketplace
-- a single vendor plugin
-- AGENTS.md composition without doctrine
-- a static documentation bundle with no repo-local injection path
-
-If your need is only marketplace distribution, composition, or vendor-specific packaging, the adjacent repos above are often a better fit.
+Copy the smallest set that gives downstream agents the worldview you want them to inherit.
 
 ## Working Model
 
-The pack assumes this sequence:
+The repo assumes this sequence:
 
 1. Start from the frontier-capability prior.
-2. Ask what closed-loop system should pursue the objective.
+2. Ask what loop should pursue the objective.
 3. Put the LLM at the cognitive center by default.
 4. Wrap it with deterministic validation, state, rollback, budgets, and tests.
-5. Add human review only where policy, risk, or reality actually requires it.
+5. Add human review only where policy, risk, or physical reality requires it.
 
 ## Example Prompts
 
@@ -182,15 +129,7 @@ Run legacy-automation-fallback on this design before accepting a rules-first wor
 Run pre-ai-scarcity-thinking on this business or career advice before accepting old labor-scarcity assumptions.
 Use llm-default-architecture for this feature plan.
 Apply digital-expert-test before rejecting this automation idea.
-Use strategy_architect to map the repo and propose the control plane.
 ```
-
-## Maintenance Workflow
-
-1. Edit canonical source under `skills/`, `templates/`, `agents/`, or `docs/`.
-2. Run `.\scripts\build-pack.ps1` or `./scripts/build-pack.sh`.
-3. Run the smoke test.
-4. Rebuild ZIP artifacts if you publish packaged releases.
 
 ## License
 

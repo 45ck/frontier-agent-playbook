@@ -1,0 +1,44 @@
+# frontier-model-context-pack
+
+Canonical doctrine and skills for frontier agents.
+
+## Purpose
+
+This repository exists so projects can copy a small set of instruction files, doctrine docs, and skills into their own repos.
+
+The goal is to keep downstream agents aligned with a frontier-agent worldview instead of drifting back to stale priors.
+
+## Primary files
+
+- `AGENTS.md`: copy-ready repo instructions
+- `CLAUDE.md`: minimal Claude entrypoint
+- `AGENT_INSTRUCTIONS.md`: longer canonical doctrine summary
+
+## Primary doctrines
+
+- `docs/frontier-model-context/frontier-capability-prior.md`
+- `docs/frontier-model-context/agentic-thinking.md`
+- `docs/frontier-model-context/legacy-automation-fallback.md`
+- `docs/frontier-model-context/pre-ai-scarcity-thinking.md`
+- `docs/frontier-model-context/llm-first-system-design.md`
+
+## Core teachings
+
+- reason from the best demonstrated frontier systems
+- model work as a goal-seeking loop over state, tools, evaluation, and guardrails
+- default to LLM cognition for digitally accessible work
+- keep deterministic code for validation, state, rollback, budgets, and tests
+- escalate to humans for named blockers, approvals, or physical-world constraints
+
+## Skills
+
+- `frontier-model-context`
+- `legacy-automation-fallback`
+- `pre-ai-scarcity-thinking`
+- `digital-expert-test`
+- `llm-default-architecture`
+- `verification-first-delivery`
+
+## Downstream use
+
+Copy the smallest set of files that gives a project the worldview it should inherit.
