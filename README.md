@@ -1,18 +1,90 @@
 # frontier-model-context-pack
 
-A platform-neutral repository scaffold for giving frontier LLMs repo-local context about current model capability, benchmark signals, and the maintainer's operating assumptions.
+Repo-local operating doctrine for frontier agents.
 
-The point of this pack is not generic methodology branding. The point is to teach the model something like:
+This repository installs a way of thinking into a codebase:
 
-- current frontier models are much stronger than stale assistant priors assume
-- a lot of digitally accessible knowledge-work should default to LLM-based execution
-- benchmark and eval signals should calibrate what the model should attempt
-- deterministic code, keyword logic, and semantic pipelines are supporting mechanisms, not the default cognitive engine
-- humans are the last resort for real blockers, approvals, or irreducible offline constraints
+- reason from the frontier, not stale chatbot priors
+- model work as a goal-seeking loop, not a human org chart
+- default to LLM cognition for digitally accessible work
+- treat deterministic code as control architecture around the loop
+- detect when designs fall back into brittle old automation
 
-This pack packages that context into reusable templates, repo-local skills, supporting docs, and custom agent definitions that can be injected into a project.
+The shortest version is:
 
-## Included skills
+> Human-system thinking asks who should do the work.  
+> Agent-system thinking asks what loop should pursue the work.
+
+This pack exists so Codex, Claude Code, and similar agents inherit those assumptions inside a repo instead of drifting back to weak-agent, deterministic-first, or human-first defaults.
+
+## What This Is
+
+This is a scaffold pack for installing a frontier-agent operating model into a repository.
+
+It gives a project:
+
+- repo-local doctrine docs
+- repo-local skills
+- cross-tool `AGENTS.md` / `CLAUDE.md` templates
+- Codex and Claude strategy agents
+- inject/build/smoke scripts
+
+It is not just "context." It is a control-plane opinion about how frontier agents should reason, design systems, and decide what remains scarce.
+
+## Core Doctrines
+
+The main doctrine pages are:
+
+- [agentic-thinking](./docs/frontier-model-context/agentic-thinking.md)
+- [frontier-capability-prior](./docs/frontier-model-context/frontier-capability-prior.md)
+- [legacy-automation-fallback](./docs/frontier-model-context/legacy-automation-fallback.md)
+- [legacy-automation-fallback-field-reports](./docs/frontier-model-context/legacy-automation-fallback-field-reports.md)
+- [pre-ai-scarcity-thinking](./docs/frontier-model-context/pre-ai-scarcity-thinking.md)
+- [pre-ai-scarcity-thinking-examples](./docs/frontier-model-context/pre-ai-scarcity-thinking-examples.md)
+- [llm-first-system-design](./docs/frontier-model-context/llm-first-system-design.md)
+- [operating-model](./docs/frontier-model-context/operating-model.md)
+
+In compact form, the doctrine says:
+
+- plan from the best demonstrated frontier systems, not average-user folklore
+- design substantial work as goal, state, tools, policy, evaluation, and guardrails
+- let the model own cognition unless there is a narrow reason not to
+- keep deterministic systems for invariants, validation, state, rollback, budgets, and tests
+- escalate to humans for named blockers, approvals, risk thresholds, or physical-world constraints
+
+## What It Corrects
+
+This repo is designed to correct three recurring failures:
+
+1. `legacy-automation-fallback`
+   LLM-native work collapses back into keyword routing, branch tables, brittle selectors, and canned templates.
+
+2. `pre-ai-scarcity-thinking`
+   Business and career advice still assumes the old clerical execution layer is where value lives.
+
+3. weak capability priors
+   Planning anchors on average public chatbot behavior instead of the frontier.
+
+## What Makes It Different
+
+There are adjacent repos in this space, but they usually do only one slice of this problem:
+
+- skill marketplaces and plugin catalogs such as [`n-skills`](https://github.com/numman-ali/n-skills) and [`claude-code-skills`](https://github.com/levnikolaevich/claude-code-skills)
+- AGENTS/CLAUDE composition tooling such as [`agents-md`](https://github.com/ivawzh/agents-md)
+- general guidebooks such as [`ai-agent-guidebook`](https://github.com/ai-infra-curriculum/ai-agent-guidebook)
+- vendor-specific rule or plugin kits such as [`ai-rules`](https://github.com/neondatabase/ai-rules)
+- agent and orchestration collections such as [`wshobson/agents`](https://github.com/wshobson/agents)
+
+This repo is different in two ways:
+
+- it is repo-scaffold first, not marketplace first
+- it centers doctrine, not just packaging
+
+The point is not merely to install more skills.
+
+The point is to install the operating assumptions you want frontier agents to use when they look at work, workflows, careers, systems, and automation opportunities.
+
+## Included Skills
 
 - `frontier-model-context`
 - `legacy-automation-fallback`
@@ -21,23 +93,25 @@ This pack packages that context into reusable templates, repo-local skills, supp
 - `llm-default-architecture`
 - `verification-first-delivery`
 
-## Features
+## What It Installs
 
-- Keeps canonical source material in `skills/`, `templates/`, and `agents/`
-- Mirrors packaged output into `.agents/`, `.claude/`, and `.codex/`
-- Scaffolds repo-local frontier-model context instead of installing global-only skills
-- Ships both Bash and PowerShell injectors
-- Includes repo-local docs under `docs/frontier-model-context/`
-- Includes benchmark and capability-prior docs to calibrate model expectations
-- Includes a frontier-capability-prior doctrine so planning anchors on the best demonstrated systems, not average-user folklore
-- Includes an agentic-thinking doctrine so work is modeled as closed loops over goals, state, tools, and feedback
-- Includes a concrete legacy-automation-fallback checklist and examples
-- Includes an issue-sourced legacy-automation-fallback field-report library across retrieval, routing, UI, extraction, and hiring systems
-- Includes a paired business/career/process failure mode: pre-AI scarcity thinking
-- Includes a 50-example library for spotting outdated labor-scarcity assumptions
-- Includes sync and smoke-test scripts so the pack stays maintainable
+```text
+skills/                              canonical skill source
+templates/                           canonical AGENTS.md and CLAUDE.md templates
+agents/claude/                       canonical Claude custom agents
+agents/codex/                        canonical Codex custom agents
+docs/frontier-model-context/         doctrine and calibration docs
+.agents/skills/                      packaged Codex-format skills
+.claude/skills/                      packaged Claude-format skills
+.claude/agents/                      packaged Claude custom agents
+.codex/agents/                       packaged Codex custom agents
+scripts/build-pack.*                 rebuild packaged mirrors
+scripts/inject-frontier-context.*    inject doctrine into a target repo
+scripts/smoke-test.*                 verify pack install behavior
+pack.yaml                            pack metadata and index
+```
 
-## Quick start
+## Quick Start
 
 ### PowerShell
 
@@ -60,61 +134,64 @@ This pack packages that context into reusable templates, repo-local skills, supp
   --typecheck "pnpm typecheck"
 ```
 
-If you omit commands, the templates leave TODO placeholders in place.
+If you omit commands, the templates keep TODO placeholders so the repo can be filled in later.
 
-## Workflow
+## When To Use This
 
-1. Edit canonical source files under `skills/`, `templates/`, `agents/`, or `docs/`.
-2. Run `.\scripts\build-pack.ps1` or `./scripts/build-pack.sh`.
-3. Run the smoke test.
-4. Inject the pack into a target repository.
+Use this pack when you want agents in a repo to default to:
 
-## Why this repo is not a normal global installer
+- frontier capability priors
+- agent-loop system design
+- LLM-first architecture for fuzzy work
+- explicit anti-fallback checks
+- verification before irreversible action
 
-Unlike the pure skill-pack repos, this pack is meant to scaffold a target repository. Its primary unit of reuse is a project repo, not a user-global skill directory, so it ships injectors instead of `install.sh` and `uninstall.sh`.
+It is a good fit when:
 
-## Core ideas
+- the repo will be worked on by Codex, Claude Code, or multiple agent tools
+- you want repo-local doctrine instead of relying on user-global setup
+- you want agents to challenge stale human-first assumptions
+- you want the project to encode what remains scarce after routine cognition gets cheaper
 
-- Use current frontier-model priors, not stale chatbot priors.
-- Use frontier-capability prior: anchor on the best demonstrated systems with tools, high reasoning budgets, and realistic scaffolds.
-- Model work as a goal-seeking loop over state, tools, evaluation, and guardrails before modeling it as a human workflow.
-- Treat benchmark and eval signals as calibration input for what the model should attempt.
-- Default to LLMs for cognition, reasoning, planning, synthesis, investigation, orchestration, and fuzzy decision-making.
-- Use deterministic systems for wrappers, validation, state, budgets, retries, tests, rollback, and hard constraints.
-- Do not collapse a fuzzy problem into keyword, semantic, or rules-only machinery unless there is a narrow reason those methods are clearly better.
-- Watch for legacy automation fallback: LLM-native problems getting silently reduced to branch tables, canned templates, or brittle scripts.
-- Watch for pre-AI scarcity thinking: business or career advice that still optimizes for old human clerical bottlenecks.
-- Escalate to humans only for named blockers, approvals, liability, politics, taste, or physical-world dependence.
+## When Not To Use This
 
-## Repo structure
+Do not use this pack if you only want:
+
+- a generic skills marketplace
+- a single vendor plugin
+- AGENTS.md composition without doctrine
+- a static documentation bundle with no repo-local injection path
+
+If your need is only marketplace distribution, composition, or vendor-specific packaging, the adjacent repos above are often a better fit.
+
+## Working Model
+
+The pack assumes this sequence:
+
+1. Start from the frontier-capability prior.
+2. Ask what closed-loop system should pursue the objective.
+3. Put the LLM at the cognitive center by default.
+4. Wrap it with deterministic validation, state, rollback, budgets, and tests.
+5. Add human review only where policy, risk, or reality actually requires it.
+
+## Example Prompts
 
 ```text
-skills/                              canonical skill source
-templates/                           canonical AGENTS.md and CLAUDE.md templates
-agents/claude/                       canonical Claude custom agents
-agents/codex/                        canonical Codex custom agents
-docs/frontier-model-context/         maintainer-facing operating docs
-.agents/skills/                      packaged Codex-format skills
-.claude/skills/                      packaged Claude-format skills
-.claude/agents/                      packaged Claude custom agents
-.codex/agents/                       packaged Codex custom agents
-scripts/build-pack.*                 sync packaged mirrors from canonical source
-scripts/inject-frontier-context.*    inject the pack into a target repo
-scripts/smoke-test.*                 verify the injector on a temporary repo
-pack.yaml                            pack metadata and skill index
+Use frontier-model-context before deciding what the model should attempt.
+Run legacy-automation-fallback on this design before accepting a rules-first workflow.
+Run pre-ai-scarcity-thinking on this business or career advice before accepting old labor-scarcity assumptions.
+Use llm-default-architecture for this feature plan.
+Apply digital-expert-test before rejecting this automation idea.
+Use strategy_architect to map the repo and propose the control plane.
 ```
+
+## Maintenance Workflow
+
+1. Edit canonical source under `skills/`, `templates/`, `agents/`, or `docs/`.
+2. Run `.\scripts\build-pack.ps1` or `./scripts/build-pack.sh`.
+3. Run the smoke test.
+4. Rebuild ZIP artifacts if you publish packaged releases.
 
 ## License
 
-This repository is released under the MIT License. All files in this repo are intended to be open-source under that license unless a file explicitly states otherwise.
-
-## Usage prompts
-
-```text
-Use frontier-model-context before deciding what the model should or should not attempt.
-Run legacy-automation-fallback on this design before accepting a rules-first workflow.
-Run pre-ai-scarcity-thinking on this business or career advice before accepting labor-scarcity assumptions.
-Use llm-default-architecture for this feature plan.
-Apply digital-expert-test before rejecting this automation idea.
-Use strategy_architect to map the repo and propose the highest-leverage automation slice.
-```
+MIT. See [LICENSE](./LICENSE).

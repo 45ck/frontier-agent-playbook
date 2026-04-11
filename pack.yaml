@@ -2,7 +2,7 @@
   "name": "frontier-model-context-pack",
   "version": "0.1.0",
   "type": "repo-scaffold-pack",
-  "summary": "Frontier model context scaffold for Codex CLI and Claude Code.",
+  "summary": "Repo-local operating doctrine for frontier agents across Codex and Claude Code.",
   "recommended_order": [
     "frontier-model-context",
     "legacy-automation-fallback",
