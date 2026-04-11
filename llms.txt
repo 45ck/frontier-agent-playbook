@@ -10,6 +10,7 @@ The goal is to keep downstream agents aligned with a frontier-agent worldview in
 
 ## Primary files
 
+- `context-anywhere.md`: single-file bundled repository context generated from every repo file except `.git/` metadata and the bundle itself
 - `AGENTS.md`: copy-ready repo instructions
 - `CLAUDE.md`: minimal Claude entrypoint
 - `AGENT_INSTRUCTIONS.md`: longer canonical doctrine summary

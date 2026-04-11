@@ -19,6 +19,7 @@ The core teachings are:
 
 This repo exists to hold a small set of reusable doctrine files and skills:
 
+- `context-anywhere.md` as a single-file bundle for agent uploads, long-context prompts, or one-shot ingestion
 - root copy-ready files such as `AGENTS.md`, `CLAUDE.md`, `AGENT_INSTRUCTIONS.md`, and `llms.txt`
 - doctrine docs under `docs/frontier-model-context/`
 - a small skills set under `skills/`
@@ -30,6 +31,8 @@ The intended use is simple:
 3. copy the relevant skills if the project uses them
 
 No build step is required.
+
+The only optional generation step is `scripts/build-context-anywhere.ps1`, which rebuilds `context-anywhere.md` from every repository file except `.git/` metadata and the bundle itself.
 
 ## With skill-harness
 
@@ -76,6 +79,18 @@ The main doctrine pages are:
 - [llm-first-system-design](./docs/frontier-model-context/llm-first-system-design.md)
 - [operating-model](./docs/frontier-model-context/operating-model.md)
 
+## Context Anywhere
+
+If you want the repo's doctrine, skills, and supporting repository context in one ingestible artifact, use [`context-anywhere.md`](./context-anywhere.md).
+
+It is generated from every repository file except `.git/` metadata and `context-anywhere.md` itself, so the bundle stays comprehensive as the repo evolves.
+
+To rebuild it from the canonical source files:
+
+```powershell
+powershell -File scripts/build-context-anywhere.ps1
+```
+
 ## Included Skills
 
 - `frontier-model-context`
@@ -88,12 +103,14 @@ The main doctrine pages are:
 ## Repo Shape
 
 ```text
+context-anywhere.md                   single-file bundled agent context
 AGENTS.md                           copy-ready repo instructions
 CLAUDE.md                           copy-ready Claude entrypoint
 AGENT_INSTRUCTIONS.md               longer canonical doctrine summary
 llms.txt                            machine-friendly repo summary
 docs/frontier-model-context/        doctrine and reference material
 skills/                             small reusable skill set
+scripts/                            optional bundle generation helper
 LICENSE                             MIT license
 ```
 
@@ -112,6 +129,7 @@ Copy these into a target repo:
 
 Copy any of:
 
+- `context-anywhere.md` when you want a single uploaded context artifact
 - selected files from `docs/frontier-model-context/`
 - selected skills from `skills/`
 
