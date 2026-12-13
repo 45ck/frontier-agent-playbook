@@ -165,6 +165,10 @@ Apply digital-expert-test before rejecting this automation idea.
 - [`45ck/repo-branding-skill`](https://github.com/45ck/repo-branding-skill) - companion utility for README visuals, logos, and social-preview assets
 - [`45ck/software-architecture-skills`](https://github.com/45ck/software-architecture-skills) - architecture-focused pack that pairs naturally with the doctrine here
 
+## Author
+
+Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_medium=readme&utm_campaign=frontier-agent-playbook), an independent software developer in Newcastle, Australia. I help people finish and ship software they've already started, including apps built with AI tools.
+
 ## License
 
 MIT. See [LICENSE](./LICENSE).
